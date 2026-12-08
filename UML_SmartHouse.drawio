@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="IPp8RpTLaS-K_qp0fnLX">
+    <mxGraphModel dx="1642" dy="837" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Appliance" vertex="1">
+          <mxGeometry height="280" width="250" x="1010" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-2" parent="C1FVUM3XR2b7F8Tac8sn-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;- next_id : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- app_id : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- app_name : string&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- rated_w : double&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- app_qty : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- enabled, backup_priority : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- owner : const Room*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- cloned : bool&lt;/span&gt;" vertex="1">
+          <mxGeometry height="134" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-3" parent="C1FVUM3XR2b7F8Tac8sn-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-4" parent="C1FVUM3XR2b7F8Tac8sn-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ setData() : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getApplianceId() : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getTotalPower() : double&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ virtual ~Appliance()&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ isRunningAt(minute : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ clone() : Appliance*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getTypeName() : string&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="250" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Room" vertex="1">
+          <mxGeometry height="293" width="370" x="590" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-6" parent="C1FVUM3XR2b7F8Tac8sn-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;- MAX_APPLIANCES : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- room_name : string&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- appliances : Appliance*[20]&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- app_count : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- clearAppliances()&lt;/span&gt;" vertex="1">
+          <mxGeometry height="89" width="370" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-7" parent="C1FVUM3XR2b7F8Tac8sn-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="370" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-8" parent="C1FVUM3XR2b7F8Tac8sn-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ Room(source : const Room&amp;amp;)&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ operator=(source : const Room&amp;amp;) : Room&amp;amp;&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ ~Room()&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getAppliance(index : int)&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getAppliance(name : const string&amp;amp;) : Appliance*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ addAppliance(app : Appliance*) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ replaceAppliance(index : int, app : Appliance*) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ removeAppliance(index : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getRoomLoad(minute : int) : double&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getBackupLoad(minute : int) : double&lt;/span&gt;" vertex="1">
+          <mxGeometry height="170" width="370" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-9" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Floor" vertex="1">
+          <mxGeometry height="270" width="230" x="300" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-10" parent="C1FVUM3XR2b7F8Tac8sn-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;- MAX_ROOMS : int&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- floor_label : string&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- rooms : Room[8]&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- room_slots : int[8]&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- room_count : int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="89" width="230" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-11" parent="C1FVUM3XR2b7F8Tac8sn-9" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-12" parent="C1FVUM3XR2b7F8Tac8sn-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getRoom(index : int)&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getRoom(name : const string&amp;amp;) : Room*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ addRoom(name : string) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ removeRoom(index : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ moveRoomToSlot(index : int, slot : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getFloorLoad(minute : int) : double&lt;/span&gt;" vertex="1">
+          <mxGeometry height="147" width="230" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-13" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="House" vertex="1">
+          <mxGeometry height="250" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-14" parent="C1FVUM3XR2b7F8Tac8sn-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;- home_n : string&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;- floors : deque&amp;lt;Floor&amp;gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="54" width="200" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-15" parent="C1FVUM3XR2b7F8Tac8sn-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="200" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-16" parent="C1FVUM3XR2b7F8Tac8sn-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getFloor(index : int)&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getFloor(name : const string&amp;amp;) : Floor*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ addFloor()&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ removeFloor(index : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getTotalLoad(minute : int) : double&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getBackupLoad(minute : int) : double&lt;/span&gt;" vertex="1">
+          <mxGeometry height="162" width="200" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-32" edge="1" parent="1" source="C1FVUM3XR2b7F8Tac8sn-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1130" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-19" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Basic Appliance" vertex="1">
+          <mxGeometry height="100" width="250" x="1210" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-21" parent="C1FVUM3XR2b7F8Tac8sn-19" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-22" parent="C1FVUM3XR2b7F8Tac8sn-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ isRunningAt(minute : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ clone() : Appliance*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getTypeName() : string&lt;/span&gt;" vertex="1">
+          <mxGeometry height="66" width="250" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-31" edge="1" parent="1" source="C1FVUM3XR2b7F8Tac8sn-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1110" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-24" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Scheduled Appliance" vertex="1">
+          <mxGeometry height="200" width="250" x="780" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-25" parent="C1FVUM3XR2b7F8Tac8sn-24" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;- start_minute, end_minute : int&lt;/span&gt;" vertex="1">
+          <mxGeometry height="54" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-26" parent="C1FVUM3XR2b7F8Tac8sn-24" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-27" parent="C1FVUM3XR2b7F8Tac8sn-24" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ setSchedule(start : int, end : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ isRunningAt(minute : int) : bool&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ clone() : Appliance*&lt;/span&gt;&lt;br style=&quot;font-family: Consolas;&quot;&gt;&lt;span style=&quot;font-family: Consolas;&quot;&gt;+ getTypeName() : string&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="250" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-28" edge="1" parent="1" source="C1FVUM3XR2b7F8Tac8sn-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1.009;entryY=0.016;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C1FVUM3XR2b7F8Tac8sn-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-29" edge="1" parent="1" source="C1FVUM3XR2b7F8Tac8sn-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.014;entryY=0.596;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C1FVUM3XR2b7F8Tac8sn-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C1FVUM3XR2b7F8Tac8sn-30" edge="1" parent="1" source="C1FVUM3XR2b7F8Tac8sn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.625;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C1FVUM3XR2b7F8Tac8sn-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,7 +1,6 @@
 #include"House.hpp"
 
-House::House(string new_home_name): home_n("My house"), grnd_flr("Ground floor"){
-    // Using the default name if the new name is invalid just like the user is.
+House::House(string new_home_name): home_n("My house"), floors{Floor("Ground floor")}{
     setHouseName(new_home_name);
 }
 string House::getHouseName() const{return home_n;}
@@ -11,6 +10,31 @@ bool House::setHouseName(string new_home_name)
     home_n = new_home_name;
     return true;
 }
-Floor& House::getFloor(){return grnd_flr;}
-const Floor& House::getFloor() const{return grnd_flr;}
-double House::getTotalLoad(int minute) const{return grnd_flr.getFloorLoad(minute);}
+int House::getFloorCount() const{return static_cast<int>(floors.size());}
+Floor& House::getFloor(int floor_index){return floors.at(floor_index);}
+const Floor& House::getFloor(int floor_index) const{return floors.at(floor_index);}
+Floor* House::getFloor(const string& name){
+    for(Floor& floor : floors)
+        if(floor.getFloorName() == name) return &floor;
+    return nullptr;
+}
+void House::addFloor(){
+    floors.emplace_back("Floor " + std::to_string(getFloorCount()));
+}
+bool House::removeFloor(int floor_index){
+    if(floor_index <= 0 || floor_index >= getFloorCount()) return false;
+    floors.erase(floors.begin() + floor_index);
+    for(int i = floor_index; i < getFloorCount(); ++i)
+        floors[i].setFloorName("Floor " + std::to_string(i));
+    return true;
+}
+double House::getTotalLoad(int minute) const{
+    double total = 0;
+    for(const Floor& floor : floors) total += floor.getFloorLoad(minute);
+    return total;
+}
+double House::getBackupLoad(int minute) const{
+    double total = 0;
+    for(const Floor& floor : floors) total += floor.getBackupLoad(minute);
+    return total;
+}

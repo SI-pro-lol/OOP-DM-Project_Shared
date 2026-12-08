@@ -2,7 +2,6 @@
 #define ElectricitySource_HPP
 #include<string>
 using namespace std;
-
 class ElectricitySource{
     string source_label;
     bool enabled;

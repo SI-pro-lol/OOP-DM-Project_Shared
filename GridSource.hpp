@@ -12,6 +12,6 @@ class GridSource: public ElectricitySource{
         int getOutageStart() const;
         int getOutageDuration() const;
         bool isGridAvailable(int minute) const;
-        double getAvailablePower(int minute) const;
+        double getAvailablePower(int minute) const override;
 };
 #endif
